@@ -1,0 +1,29 @@
+{
+  "name": "lead-intelligence-actor",
+  "title": "Lead Intelligence Engine",
+  "description": "Find businesses with missing websites from Google Maps",
+  "version": "1.0",
+  "buildTag": "latest",
+  "envVars": [],
+  "input": {
+    "type": "object",
+    "properties": {
+      "search": {
+        "type": "string",
+        "title": "Search Keyword",
+        "default": "restaurant"
+      },
+      "location": {
+        "type": "string",
+        "title": "Location",
+        "default": "Dhaka"
+      },
+      "maxResults": {
+        "type": "integer",
+        "title": "Max Results",
+        "default": 20
+      }
+    },
+    "required": ["search", "location"]
+  }
+}
